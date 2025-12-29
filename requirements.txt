@@ -1,0 +1,10 @@
+streamlit==1.32.0
+pandas==2.2.1
+matplotlib==3.8.3
+seaborn==0.13.2
+numpy==1.26.4
+requests==2.31.0
+scipy>=1.11.0
+windrose==1.9.0
+streamlit-folium==0.19.0
+folium==0.16.0
